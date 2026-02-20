@@ -1,4 +1,5 @@
-# React + Vite
+# Laboratorio 2 Emiliano Enriquez A01174554
+React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
